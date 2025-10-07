@@ -1,0 +1,22 @@
+      body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      justify-content: space-around; /* center navbar items */
+      background-color: white;
+      /* border:2px solid gray; */
+    }
+
+    .item {
+      color: black;
+      padding: 14px 20px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .item:hover {
+      background-color:lightsteelblue;
+    }
